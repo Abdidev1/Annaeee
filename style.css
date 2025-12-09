@@ -1,0 +1,94 @@
+/* Basic Reset and Font Setup */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Very light, calming background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333; /* Darker text for readability */
+}
+
+/* Main Container Styling */
+.apology-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    text-align: center;
+    border-top: 5px solid #ff69b4; /* Pink border for a friendly touch */
+}
+
+/* Header Styling */
+h1 {
+    color: #ff69b4; /* Hot Pink */
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+/* Message Box Styling */
+.to-text {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.message-box {
+    background-color: #fff0f5; /* Lightest pink background for the text */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    text-align: left;
+    border: 1px dashed #ffc0cb;
+}
+
+/* Image Placeholder Styling */
+.image-placeholder {
+    margin: 20px 0;
+}
+
+.apology-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Button Styling */
+.forgive-btn {
+    background-color: #ff69b4; /* Hot Pink */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px; /* Pill shape */
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+    margin-bottom: 15px;
+}
+
+.forgive-btn:hover {
+    background-color: #e05c9e; /* Slightly darker pink on hover */
+    transform: translateY(-2px); /* Lift effect */
+}
+
+/* Thank You Message Styling */
+#thank-you-message {
+    color: #ff69b4;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #e6ffe6; /* Light green to signify acceptance/peace */
+    border-radius: 8px;
+}
+
+/* From Text */
+.from-text {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #777;
+}

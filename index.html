@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message Just For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="apology-container">
+        <h1>I Am So Sorry.</h1>
+        <p class="to-text">To Annaeeeeeeeeeeeeeeeeeeeeeeeeee</p>
+        
+        <div class="message-box">
+            <p>
+                I know I messed up, and I truly regret what I said/did. 
+                Our friendship means the world to me, and seeing you hurt 
+                or upset makes me cry.
+            </p>
+            <p>
+                Please forgive me.
+            </p>
+        </div>
+        
+       
+        
+        <button class="forgive-btn" onclick="showMessage()">
+            Click to Accept My Apology
+        </button>
+        
+        <p id="thank-you-message" style="display:none;">
+            Thank you. That means a lot. Let's Playyy Robloxxxxx & Send Each Otherrrr Reelsssss.
+        </p>
+
+        <p class="from-text">
+            Annaeeeeeee
+        </p>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById('thank-you-message').style.display = 'block';
+            document.querySelector('.forgive-btn').style.display = 'none'; // Hide the button
+        }
+    </script>
+</body>
+</html>
